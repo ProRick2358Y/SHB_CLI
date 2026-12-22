@@ -1,14 +1,14 @@
 # SHB CLI
 
-> An AI-powered command-line assistant built during the GDG Hackathon.
+> An AI-powered command-line assistant.
 
 ---
 
 ## About the Project
 
-SHB CLI (Second-Hand Bot CLI) is an intelligent command-line assistant developed as part of a hackathon project. It demonstrates how Large Language Models (LLMs) can interact with a local system through a secure and user-friendly terminal interface.
+SHB CLI (Second-Hand Bot CLI) is an intelligent command-line assistant. 
 
-Unlike a traditional chatbot, SHB CLI can understand natural language instructions and perform real tasks such as executing shell commands, managing files, retrieving information from the web, and assisting developers directly from the terminal. It can even make sense out of images.
+It can understand natural language instructions and perform real tasks such as executing shell commands, managing files, retrieving information from the web, and assisting developers directly from the terminal. It can even make sense out of images.
 
 To ensure safety, every potentially sensitive operation requires explicit user confirmation before execution.
 
@@ -24,7 +24,7 @@ To ensure safety, every potentially sensitive operation requires explicit user c
 - Rich Markdown output in the terminal
 - Automatic API key failover support
 - Lightweight and developer-friendly
-- Cross-platform support (Linux, Windows, and Android via Termux)
+- Cross-platform support (tested on GNU/Linux, Windows, and Android via Termux)
 
 ---
 
@@ -76,6 +76,7 @@ If you just want to get the project to work without cloning the repository, just
 * `app.py` — The Main Code
 * `constitution.md` — **The core system prompt** defining the bot's personality
 * `requirements.txt` — Dependencies
+* `Host.txt` — Though not necessary, it is just a small guide on how to host it in case you lose this repository.
 
 ---
 
@@ -272,17 +273,14 @@ SHB_CLI/
 ├── requirements.txt
 ├── constitution.md
 ├── .env
+├── Host.txt
 ├── LICENSE
 ├── README.md
-├── ARCHITECTURE.md
-├── PRD.md
-├── TASK_BREAKDOWN.md
-└── tests/
 ```
 
 ---
 
-## Future Improvements
+## Future Improvement Ideas
 
 - Additional AI tools
 - Plugin support
@@ -290,22 +288,6 @@ SHB_CLI/
 - More automation capabilities
 - Improved terminal interface
 - Expanded platform support
-
----
-
-## Hackathon Project
-
-This project was developed during a hackathon to explore how AI can be integrated into the command line to create a powerful and secure assistant. We tried to stick to the **Knowledge and Compliance Agents** path of the Hackathon, but the Bot surely is compliant with the other paths of **Developer Productivity Tools** and **Business Process Automation** as it can assist the developers for the former, and can write scripts for the latter one.
-
-The primary objective was to build a practical CLI tool capable of understanding natural language, having a computer vision, and interacting with the local system while maintaining user safety through explicit confirmation before sensitive operations.
-
----
-
-## Credits
-
-Developed by the SHB CLI Team.
-
-Special thanks to everyone who contributed ideas, testing, and feedback during the hackathon.
 
 ---
 
